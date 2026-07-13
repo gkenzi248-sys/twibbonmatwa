@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Website Twibbon MATWA 2026 - SMPIT Al Itqon">
+    <meta name="theme-color" content="#050816">
+    
+    <title>TWIBBON MATWA 2026 - SMPIT Al Itqon</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Fabric.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.0/fabric.min.js"></script>
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ============================================
+         LOADING SCREEN
+         ============================================ -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-container">
+            <div class="loading-logos">
+                <div class="loading-logo-wrapper">
+                    <img src="assets/logokabinet.png" alt="Kabinet Evolusi" class="loading-logo loading-logo-primary">
+                </div>
+                <div class="loading-logo-wrapper">
+                    <img src="assets/logosmpitalitqon.png" alt="SMPIT Al Itqon" class="loading-logo loading-logo-secondary">
+                </div>
+            </div>
+            
+            <div class="loading-glow"></div>
+            
+            <h1 class="loading-title">TWIBBON MATWA 2026</h1>
+            
+            <div class="loading-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================
+         LANDING PAGE
+         ============================================ -->
+    <div id="landingPage" class="landing-page" style="display: none;">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="navbar-container">
+                <div class="navbar-logo">
+                    <img src="assets/logokabinet.png" alt="Kabinet Evolusi" class="navbar-logo-img">
+                    <span class="navbar-text">MATWA 2026</span>
+                </div>
+                <div class="navbar-secondary-logo">
+                    <img src="assets/logosmpitalitqon.png" alt="SMPIT Al Itqon" class="navbar-secondary-logo-img">
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-logos">
+                    <img src="assets/logokabinet.png" alt="Kabinet Evolusi" class="hero-logo-primary">
+                    <img src="assets/logosmpitalitqon.png" alt="SMPIT Al Itqon" class="hero-logo-secondary">
+                </div>
+                
+                <h1 class="hero-title">Website Twibbon MATWA 2026</h1>
+                
+                <p class="hero-subtitle">
+                    Website resmi pembuatan Twibbon MATWA yang dikelola oleh IPSI Kabinet Evolusi 2026/2027 SMPIT Al Itqon.
+                </p>
+                
+                <button class="btn btn-primary btn-large" id="scrollToRoleBtn">
+                    Buat Twibbon Sekarang
+                </button>
+
+                <!-- Scroll Indicator -->
+                <div class="scroll-indicator">
+                    <div class="scroll-dot"></div>
+                </div>
+            </div>
+
+            <!-- Animated Background Elements -->
+            <div class="hero-background">
+                <div class="star star-1"></div>
+                <div class="star star-2"></div>
+                <div class="star star-3"></div>
+                <div class="star star-4"></div>
+                <div class="star star-5"></div>
+                <div class="planet planet-1"></div>
+                <div class="planet planet-2"></div>
+            </div>
+        </section>
+
+        <!-- Role Selection Section -->
+        <section class="role-section" id="roleSection">
+            <div class="role-container">
+                <h2 class="section-title">Pilih Peran Anda</h2>
+                <p class="section-subtitle">Buat twibbon resmi sesuai dengan peran Anda di MATWA 2026</p>
+                
+                <div class="role-cards">
+                    <!-- Peserta Card -->
+                    <div class="role-card" id="pesertaCard">
+                        <div class="role-card-inner">
+                            <div class="role-icon">⚔️</div>
+                            <h3 class="role-title">Peserta</h3>
+                            <p class="role-description">
+                                Buat twibbon resmi sebagai peserta MATWA 2026.
+                            </p>
+                            <button class="btn btn-secondary" data-role="peserta">
+                                Pilih Peserta
+                            </button>
+                        </div>
+                        <div class="role-card-glow"></div>
+                    </div>
+
+                    <!-- Panitia Card -->
+                    <div class="role-card" id="panitiaCard">
+                        <div class="role-card-inner">
+                            <div class="role-icon">🛡️</div>
+                            <h3 class="role-title">Panitia</h3>
+                            <p class="role-description">
+                                Buat twibbon resmi sebagai panitia MATWA 2026.
+                            </p>
+                            <button class="btn btn-secondary" data-role="panitia">
+                                Pilih Panitia
+                            </button>
+                        </div>
+                        <div class="role-card-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About MATWA Section -->
+        <section class="about-section">
+            <div class="about-container">
+                <h2 class="section-title">Tentang MATWA</h2>
+                
+                <div class="about-cards">
+                    <!-- Card 1 -->
+                    <div class="about-card">
+                        <div class="about-card-icon">📖</div>
+                        <h3>Mengenal Lingkungan Sekolah</h3>
+                        <p>Belajar mengenal lingkungan, budaya, dan tata tertib sekolah.</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="about-card">
+                        <div class="about-card-icon">🤝</div>
+                        <h3>Menjalin Ukhuwah</h3>
+                        <p>Membangun persahabatan dan kebersamaan dengan keluarga baru di SMPIT Al Itqon.</p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="about-card">
+                        <div class="about-card-icon">🌱</div>
+                        <h3>Bertumbuh Bersama</h3>
+                        <p>Menjadi pribadi yang berakhlak, disiplin, dan siap berkembang.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-container">
+                <p class="footer-title">Website Twibbon MATWA 2026</p>
+                <p class="footer-text">Developed by</p>
+                <p class="footer-text">IPSI Kabinet Evolusi 2026/2027</p>
+                <p class="footer-text">SMPIT Al Itqon</p>
+                
+                <div class="footer-socials">
+                    <a href="https://instagram.com/ipsi.smpitalitqon" target="_blank" class="social-link" onclick="event.stopPropagation()">
+                        📱 Instagram OSIS
+                    </a>
+                    <a href="https://instagram.com/itqonmedia_" target="_blank" class="social-link" onclick="event.stopPropagation()">
+                        📱 Instagram Sekolah
+                    </a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- ============================================
+         EDITOR PAGE
+         ============================================ -->
+    <div id="editorPage" class="editor-page" style="display: none;">
+        <!-- Header -->
+        <header class="editor-header">
+            <button class="btn-back" id="backBtn">
+                ← Kembali
+            </button>
+            <h1 class="editor-title" id="editorTitle">Editor Twibbon</h1>
+            <div class="header-spacer"></div>
+        </header>
+
+        <!-- Editor Container -->
+        <div class="editor-container">
+            <!-- Sidebar -->
+            <aside class="editor-sidebar">
+                <div class="sidebar-section">
+                    <h3 class="sidebar-title">Upload Foto</h3>
+                    <input 
+                        type="file" 
+                        id="imageInput" 
+                        accept="image/*" 
+                        class="file-input"
+                    >
+                    <label for="imageInput" class="file-label">
+                        <span class="upload-icon">📤</span>
+                        <span class="upload-text">Pilih Foto</span>
+                    </label>
+                </div>
+
+                <div class="sidebar-section">
+                    <h3 class="sidebar-title">Kontrol</h3>
+                    
+                    <div class="control-group">
+                        <label for="zoomSlider" class="control-label">Zoom</label>
+                        <input 
+                            type="range" 
+                            id="zoomSlider" 
+                            min="0.5" 
+                            max="3" 
+                            step="0.1" 
+                            value="1" 
+                            class="slider"
+                        >
+                        <span id="zoomValue" class="control-value">100%</span>
+                    </div>
+
+                    <div class="control-group">
+                        <label for="rotateSlider" class="control-label">Rotasi</label>
+                        <input 
+                            type="range" 
+                            id="rotateSlider" 
+                            min="0" 
+                            max="360" 
+                            step="1" 
+                            value="0" 
+                            class="slider"
+                        >
+                        <span id="rotateValue" class="control-value">0°</span>
+                    </div>
+
+                    <div class="control-group">
+                        <label for="opacitySlider" class="control-label">Opacity</label>
+                        <input 
+                            type="range" 
+                            id="opacitySlider" 
+                            min="0" 
+                            max="1" 
+                            step="0.1" 
+                            value="1" 
+                            class="slider"
+                        >
+                        <span id="opacityValue" class="control-value">100%</span>
+                    </div>
+                </div>
+
+                <div class="sidebar-section">
+                    <button class="btn btn-secondary btn-block" id="resetBtn">
+                        ↻ Reset
+                    </button>
+                </div>
+
+                <div class="sidebar-section">
+                    <button class="btn btn-primary btn-block" id="downloadBtn">
+                        ⬇️ Download PNG
+                    </button>
+                </div>
+            </aside>
+
+            <!-- Canvas Area -->
+            <main class="editor-main">
+                <div class="canvas-wrapper">
+                    <div class="canvas-container">
+                        <canvas id="fabricCanvas"></canvas>
+                    </div>
+                    <div class="canvas-hint" id="canvasHint">
+                        <p>Upload foto untuk memulai</p>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- ============================================
+         NOTIFICATIONS
+         ============================================ -->
+    <div id="loadingSpinner" class="loading-spinner" style="display: none;">
+        <div class="spinner"></div>
+        <p>Memproses...</p>
+    </div>
+
+    <div id="successMessage" class="success-message" style="display: none;">
+        <p id="successText">✓ Berhasil!</p>
+    </div>
+
+    <div id="errorMessage" class="error-message" style="display: none;">
+        <p id="errorText">✗ Terjadi kesalahan</p>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
